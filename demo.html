@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>在线练习 · 演示题库</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #f2f4f7; color: #1a1a1a; line-height: 1.6;
+    }
+    .wrap { max-width: 760px; margin: 24px auto; padding: 0 16px; }
+    .head { background: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    .head h1 { font-size: 20px; margin: 0 0 4px; }
+    .head p { margin: 0; color: #888; font-size: 13px; }
+    .question { background: #fff; border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+    .stem { font-weight: 600; margin-bottom: 12px; }
+    .stem .num { color: #2f6bff; margin-right: 6px; }
+    .opt { display: block; padding: 8px 12px; border-radius: 8px; margin-bottom: 4px; }
+    .opt:hover { background: #f5f7fb; }
+    .opt input { margin-right: 8px; }
+    .fill-input { width: 100%; padding: 10px; border: 1px solid #d9d9d9; border-radius: 8px; font-size: 14px; }
+    textarea.fill-input { min-height: 90px; resize: vertical; }
+    .tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 10px; background: #eef2ff; color: #2f6bff; margin-bottom: 8px; }
+    .submit { display: block; width: 100%; padding: 14px; border: none; border-radius: 12px; background: #2f6bff; color: #fff; font-size: 16px; cursor: pointer; margin-top: 8px; }
+    .submit:hover { background: #2457d6; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="head">
+      <h1>在线练习 · 演示题库</h1>
+      <p>本页用于测试「学习助手」插件。点击右下角 📖 按钮 →「扫描题目」。</p>
+    </div>
+
+    <div class="question">
+      <span class="tag">单选题</span>
+      <div class="stem"><span class="num">1.</span>下列哪个协议工作在传输层，负责端到端的可靠数据传输？</div>
+      <label class="opt"><input type="radio" name="q1"> A. HTTP</label>
+      <label class="opt"><input type="radio" name="q1"> B. TCP</label>
+      <label class="opt"><input type="radio" name="q1"> C. IP</label>
+      <label class="opt"><input type="radio" name="q1"> D. DNS</label>
+    </div>
+
+    <div class="question">
+      <span class="tag">多选题</span>
+      <div class="stem"><span class="num">2.</span>（多选）下列属于面向对象程序设计三大特征的有哪些？</div>
+      <label class="opt"><input type="checkbox" name="q2"> A. 封装</label>
+      <label class="opt"><input type="checkbox" name="q2"> B. 继承</label>
+      <label class="opt"><input type="checkbox" name="q2"> C. 多态</label>
+      <label class="opt"><input type="checkbox" name="q2"> D. 编译</label>
+    </div>
+
+    <div class="question">
+      <span class="tag">判断题</span>
+      <div class="stem"><span class="num">3.</span>HTTP 是无状态协议，因此服务器无法识别同一用户的不同请求。</div>
+      <label class="opt"><input type="radio" name="q3"> A. 正确</label>
+      <label class="opt"><input type="radio" name="q3"> B. 错误</label>
+    </div>
+
+    <div class="question">
+      <span class="tag">填空题</span>
+      <div class="stem"><span class="num">4.</span>HTML 中用于定义段落标签的是 ______。</div>
+      <input type="text" class="fill-input" placeholder="请输入答案">
+    </div>
+
+    <div class="question">
+      <span class="tag">简答题</span>
+      <div class="stem"><span class="num">5.</span>简述进程和线程的主要区别。</div>
+      <textarea class="fill-input" placeholder="请在此作答"></textarea>
+    </div>
+
+    <button class="submit">交卷（演示用，无实际判分）</button>
+  </div>
+</body>
+</html>
